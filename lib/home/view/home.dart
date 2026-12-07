@@ -30,7 +30,7 @@ class _HomeState extends State<Home> {
   @override
   Widget build(BuildContext context) {
     const id = 'DeRosa';
-    const title = 'Oct 29 - Nov 7';
+    const title = 'Nov 8 - Nov 22';
     const price = '670';
     final timeStamp = DateTime.now().toString();
 
